@@ -24,3 +24,5 @@ gewn
 sjc_official
 axnnews
 lordhito
+billybetz
+slack_au
